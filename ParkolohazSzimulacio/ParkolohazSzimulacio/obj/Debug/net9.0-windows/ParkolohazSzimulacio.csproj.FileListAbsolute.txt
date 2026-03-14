@@ -1,0 +1,17 @@
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\bin\Debug\net9.0-windows\ParkolohazSzimulacio.exe
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\bin\Debug\net9.0-windows\ParkolohazSzimulacio.deps.json
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\bin\Debug\net9.0-windows\ParkolohazSzimulacio.runtimeconfig.json
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\bin\Debug\net9.0-windows\ParkolohazSzimulacio.dll
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\bin\Debug\net9.0-windows\ParkolohazSzimulacio.pdb
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.Form1.resources
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.csproj.GenerateResource.cache
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.AssemblyInfoInputs.cache
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.AssemblyInfo.cs
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.csproj.CoreCompileInputs.cache
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.sourcelink.json
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.dll
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\refint\ParkolohazSzimulacio.dll
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.pdb
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ParkolohazSzimulacio.genruntimeconfig.cache
+C:\Users\diak\Desktop\pal_orsolya\DataBase\260117\ParkolohazSzimulacio\ParkolohazSzimulacio\obj\Debug\net9.0-windows\ref\ParkolohazSzimulacio.dll
